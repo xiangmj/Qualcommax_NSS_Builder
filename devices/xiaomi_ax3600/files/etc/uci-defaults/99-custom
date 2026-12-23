@@ -22,8 +22,8 @@ for dev in $(uci show wireless | grep "=wifi-device" | cut -d'.' -f2 | cut -d'='
 
     for iface in $(uci show wireless | grep "device='${dev}'" | cut -d'.' -f2); do
         uci set wireless.${iface}.disabled='0'
-        uci set wireless.${iface}.encryption='psk2+ccmp'
-        uci set wireless.${iface}.key='<YOUR_WIFI_PASSWORD>'
+        uci set wireless.${iface}.encryption='none'
+        uci -q delete wireless.${iface}.key
         if [ "$band" = "2g" ]; then
             uci set wireless.${iface}.ssid='<YOUR_2G_SSID>'
         elif [ "$band" = "5g" ]; then
