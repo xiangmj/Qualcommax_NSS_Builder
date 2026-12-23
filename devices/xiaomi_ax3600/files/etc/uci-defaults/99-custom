@@ -25,9 +25,9 @@ for dev in $(uci show wireless | grep "=wifi-device" | cut -d'.' -f2 | cut -d'='
         uci set wireless.${iface}.encryption='none'
         uci -q delete wireless.${iface}.key
         if [ "$band" = "2g" ]; then
-            uci set wireless.${iface}.ssid='<YOUR_2G_SSID>'
+            uci set wireless.${iface}.ssid='HY-002'
         elif [ "$band" = "5g" ]; then
-            uci set wireless.${iface}.ssid='<YOUR_5G_SSID>'
+            uci set wireless.${iface}.ssid='HY-002_5G'
         fi
     done
 done
