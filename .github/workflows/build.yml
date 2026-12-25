@@ -60,26 +60,26 @@ jobs:
         mesh needs 11.4, the last line that accepts a mesh interface:
         `uci set nss-wifi.general.firmware=11.4; uci commit nss-wifi; reboot`.
 
-  ppe-wifi-offload:
-    uses: ./.github/workflows/build-flavour.yml
-    secrets: inherit
-    with:
-      upstream_repo: JuliusBairaktaris/openwrt-ppe-nss
-      upstream_ref: ppe-wifi-offload
-      variant: ppe-wifi-offload
-      release_prefix: ppe-wifi-offload
-      title: OpenWrt ppe-wifi-offload
-      devices: '["xiaomi_ax3600"]'
-      feeds: |
-        src-git luci https://github.com/JuliusBairaktaris/luci.git;luci-app-ppe-qos
-      notes: |
-        Pick the `...-<your device>-squashfs-sysupgrade.bin` asset and flash
-        it over an existing OpenWrt install. These are sysupgrade images only -
-        there is no factory image; install stock OpenWrt first if you are not
-        already running it.
-
-        Wired offload runs in the PPE through the fw4 flowtable, switchdev
-        and tc, as in ppe-nss. This flavour has no NSS: there is no NSS
-        firmware and no NSS Wi-Fi offload. ath11k runs its data path on the
-        host CPUs, and Airtime Queue Limits (AQL) keep its transmit queues
-        short, so latency stays low under load.
+  # ppe-wifi-offload:
+  #   uses: ./.github/workflows/build-flavour.yml
+  #   secrets: inherit
+  #   with:
+  #     upstream_repo: JuliusBairaktaris/openwrt-ppe-nss
+  #     upstream_ref: ppe-wifi-offload
+  #     variant: ppe-wifi-offload
+  #     release_prefix: ppe-wifi-offload
+  #     title: OpenWrt ppe-wifi-offload
+  #     devices: '["xiaomi_ax3600"]'
+  #     feeds: |
+  #       src-git luci https://github.com/JuliusBairaktaris/luci.git;luci-app-ppe-qos
+  #     notes: |
+  #       Pick the `...-<your device>-squashfs-sysupgrade.bin` asset and flash
+  #       it over an existing OpenWrt install. These are sysupgrade images only -
+  #       there is no factory image; install stock OpenWrt first if you are not
+  #       already running it.
+  #
+  #       Wired offload runs in the PPE through the fw4 flowtable, switchdev
+  #       and tc, as in ppe-nss. This flavour has no NSS: there is no NSS
+  #       firmware and no NSS Wi-Fi offload. ath11k runs its data path on the
+  #       host CPUs, and Airtime Queue Limits (AQL) keep its transmit queues
+  #       short, so latency stays low under load.
