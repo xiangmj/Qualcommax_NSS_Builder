@@ -1,0 +1,73 @@
+{
+ "latest": "ppe-nss-20261225T021156Z-51707327462",
+ "releases": [
+  {
+   "tag": "ppe-nss-20261225T021156Z-51707327462",
+   "time": 1798168586,
+   "groups": [
+    "xiaomi_ax3600"
+   ]
+  },
+  {
+   "tag": "ppe-nss-20261224T180003Z-51639404624",
+   "time": 1798139785,
+   "groups": [
+    "xiaomi_ax3600"
+   ]
+  },
+  {
+   "tag": "ppe-nss-20261224T004737Z-51476235663",
+   "time": 1798081679,
+   "groups": [
+    "xiaomi_ax3600"
+   ]
+  }
+ ],
+ "flavours": {
+  "ppe-nss": {
+   "latest": "ppe-nss-20261225T021156Z-51707327462",
+   "releases": [
+    {
+     "tag": "ppe-nss-20261225T021156Z-51707327462",
+     "time": 1798168586,
+     "groups": [
+      "xiaomi_ax3600"
+     ]
+    },
+    {
+     "tag": "ppe-nss-20261224T180003Z-51639404624",
+     "time": 1798139785,
+     "groups": [
+      "xiaomi_ax3600"
+     ]
+    },
+    {
+     "tag": "ppe-nss-20261224T004737Z-51476235663",
+     "time": 1798081679,
+     "groups": [
+      "xiaomi_ax3600"
+     ]
+    }
+   ]
+  },
+  "ppe-wifi-offload": {
+   "latest": "ppe-wifi-offload-20261224T180006Z-51639404624",
+   "releases": [
+    {
+     "tag": "ppe-wifi-offload-20261224T180006Z-51639404624",
+     "time": 1798139030,
+     "groups": [
+      "xiaomi_ax3600"
+     ]
+    },
+    {
+     "tag": "ppe-wifi-offload-20261224T004734Z-51476235663",
+     "time": 1798081960,
+     "groups": [
+      "xiaomi_ax3600"
+     ]
+    }
+   ]
+  }
+ }
+}

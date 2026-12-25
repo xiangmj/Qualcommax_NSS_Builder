@@ -1,0 +1,19 @@
+{
+ "latest": "ppe-wifi-offload-20261224T180006Z-51639404624",
+ "releases": [
+  {
+   "tag": "ppe-wifi-offload-20261224T180006Z-51639404624",
+   "time": 1798139030,
+   "groups": [
+    "xiaomi_ax3600"
+   ]
+  },
+  {
+   "tag": "ppe-wifi-offload-20261224T004734Z-51476235663",
+   "time": 1798081960,
+   "groups": [
+    "xiaomi_ax3600"
+   ]
+  }
+ ]
+}
